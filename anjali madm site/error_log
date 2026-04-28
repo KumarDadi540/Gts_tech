@@ -1,0 +1,120 @@
+[14-Jun-2018 13:29:57 UTC] PHP Fatal error:  Call to undefined function alert() in /home/goldensuntechn/public_html/index.php on line 146
+[14-Jun-2018 13:30:46 UTC] PHP Fatal error:  Call to undefined function alert() in /home/goldensuntechn/public_html/index.php on line 146
+[14-Jun-2018 13:31:45 UTC] PHP Parse error:  syntax error, unexpected 'Thank' (T_STRING), expecting ',' or ';' in /home/goldensuntechn/public_html/index.php on line 148
+[14-Jun-2018 13:31:47 UTC] PHP Parse error:  syntax error, unexpected 'Thank' (T_STRING), expecting ',' or ';' in /home/goldensuntechn/public_html/index.php on line 148
+[14-Jun-2018 13:31:49 UTC] PHP Parse error:  syntax error, unexpected 'Thank' (T_STRING), expecting ',' or ';' in /home/goldensuntechn/public_html/index.php on line 148
+[14-Jun-2018 13:31:54 UTC] PHP Parse error:  syntax error, unexpected 'Thank' (T_STRING), expecting ',' or ';' in /home/goldensuntechn/public_html/index.php on line 148
+[14-Jun-2018 13:31:58 UTC] PHP Parse error:  syntax error, unexpected 'Thank' (T_STRING), expecting ',' or ';' in /home/goldensuntechn/public_html/index.php on line 148
+[18-Jun-2018 07:03:42 UTC] PHP Warning:  filesize(): stat failed for ./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg in /home/goldensuntechn/public_html/careers.php on line 136
+[18-Jun-2018 07:03:42 UTC] PHP Warning:  fopen(): Filename cannot be empty in /home/goldensuntechn/public_html/careers.php on line 138
+[18-Jun-2018 07:03:42 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 140
+[18-Jun-2018 07:03:42 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 142
+[18-Jun-2018 07:06:27 UTC] PHP Warning:  fopen(186252): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 138
+[18-Jun-2018 07:06:27 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 140
+[18-Jun-2018 07:06:27 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 142
+[18-Jun-2018 07:10:31 UTC] PHP Warning:  fopen(388551): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 138
+[18-Jun-2018 07:10:31 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 140
+[18-Jun-2018 07:10:31 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 142
+[18-Jun-2018 07:17:55 UTC] PHP Warning:  fopen(89574): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 93
+[18-Jun-2018 07:17:55 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 95
+[18-Jun-2018 07:17:55 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 97
+[18-Jun-2018 07:19:17 UTC] PHP Warning:  fopen(186252): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 93
+[18-Jun-2018 07:19:17 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 95
+[18-Jun-2018 07:19:17 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 97
+[18-Jun-2018 07:38:07 UTC] PHP Warning:  fopen(): Filename cannot be empty in /home/goldensuntechn/public_html/careers.php on line 83
+[18-Jun-2018 07:38:07 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 85
+[18-Jun-2018 07:38:07 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 87
+[18-Jun-2018 07:57:39 UTC] PHP Warning:  filesize(): stat failed for ./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg in /home/goldensuntechn/public_html/careers.php on line 79
+[18-Jun-2018 07:57:39 UTC] PHP Warning:  fopen(./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 81
+[18-Jun-2018 07:57:39 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 83
+[18-Jun-2018 07:57:39 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 85
+[18-Jun-2018 07:58:06 UTC] PHP Warning:  filesize(): stat failed for ./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg in /home/goldensuntechn/public_html/careers.php on line 79
+[18-Jun-2018 07:58:06 UTC] PHP Warning:  fopen(./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 81
+[18-Jun-2018 07:58:06 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 83
+[18-Jun-2018 07:58:06 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 85
+[18-Jun-2018 08:59:39 UTC] PHP Warning:  filesize(): stat failed for ./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg in /home/goldensuntechn/public_html/careers.php on line 94
+[18-Jun-2018 08:59:39 UTC] PHP Warning:  fopen(./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 96
+[18-Jun-2018 08:59:39 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 98
+[18-Jun-2018 08:59:39 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 100
+[18-Jun-2018 09:07:46 UTC] PHP Warning:  fread() expects parameter 2 to be long, string given in /home/goldensuntechn/public_html/careers.php on line 98
+[18-Jun-2018 09:42:19 UTC] PHP Warning:  fread() expects parameter 2 to be long, string given in /home/goldensuntechn/public_html/careers.php on line 98
+[18-Jun-2018 09:55:52 UTC] PHP Warning:  file_get_contents(/tmp/phpT18eqK): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 119
+[18-Jun-2018 09:58:08 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 09:58:31 UTC] PHP Warning:  file_get_contents(/tmp/phpFK1neG): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 119
+[18-Jun-2018 09:58:31 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 09:59:29 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 09:59:48 UTC] PHP Warning:  file_get_contents(/tmp/phptfkEdJ): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 119
+[18-Jun-2018 09:59:48 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 10:04:07 UTC] PHP Warning:  file_get_contents(8163705116_makita_brand_logos_195x95.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 119
+[18-Jun-2018 10:04:07 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 10:05:18 UTC] PHP Warning:  file_get_contents(8163705116_makita_brand_logos_195x95.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 119
+[18-Jun-2018 10:05:18 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 10:05:42 UTC] PHP Warning:  file_get_contents(8163705116_makita_brand_logos_195x95.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 119
+[18-Jun-2018 10:05:42 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 148
+[18-Jun-2018 10:42:06 UTC] PHP Warning:  getimagesize(): Filename cannot be empty in /home/goldensuntechn/public_html/careers.php on line 20
+[18-Jun-2018 10:42:06 UTC] PHP Warning:  filesize(): stat failed for ./resumes/DSC00840.JPG in /home/goldensuntechn/public_html/careers.php on line 98
+[18-Jun-2018 10:42:06 UTC] PHP Warning:  fopen(./resumes/DSC00840.JPG): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 100
+[18-Jun-2018 10:42:06 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 102
+[18-Jun-2018 10:42:06 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 104
+[18-Jun-2018 11:12:12 UTC] PHP Warning:  filesize(): stat failed for ./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg in /home/goldensuntechn/public_html/careers.php on line 98
+[18-Jun-2018 11:12:12 UTC] PHP Warning:  fopen(./resumes/WhatsApp Image 2018-06-15 at 9.22.20 PM.jpeg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 100
+[18-Jun-2018 11:12:12 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 102
+[18-Jun-2018 11:12:12 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 104
+[18-Jun-2018 11:17:23 UTC] PHP Warning:  filesize(): stat failed for ./resumes/saki.jpeg in /home/goldensuntechn/public_html/careers.php on line 98
+[18-Jun-2018 11:17:23 UTC] PHP Warning:  fopen(./resumes/saki.jpeg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 100
+[18-Jun-2018 11:17:23 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 102
+[18-Jun-2018 11:17:23 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 104
+[19-Jun-2018 08:59:37 UTC] PHP Warning:  file_get_contents(aa.pdf): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/mailwithattach.php on line 4
+[19-Jun-2018 09:00:02 UTC] PHP Warning:  file_get_contents(aa.pdf): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/mailwithattach.php on line 4
+[19-Jun-2018 09:00:33 UTC] PHP Warning:  file_get_contents(aa.pdf): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/mailwithattach.php on line 4
+[19-Jun-2018 09:23:13 UTC] PHP Warning:  getimagesize(): Filename cannot be empty in /home/goldensuntechn/public_html/careers.php on line 22
+[19-Jun-2018 09:23:13 UTC] PHP Warning:  filesize(): stat failed for ./resumes/DSC00840.JPG in /home/goldensuntechn/public_html/careers.php on line 100
+[19-Jun-2018 09:23:13 UTC] PHP Warning:  fopen(./resumes/DSC00840.JPG): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 102
+[19-Jun-2018 09:23:13 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 104
+[19-Jun-2018 09:23:13 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 106
+[19-Jun-2018 09:32:05 UTC] PHP Warning:  file_get_contents(60X60.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 91
+[19-Jun-2018 09:57:43 UTC] PHP Parse error:  syntax error, unexpected end of file in /home/goldensuntechn/public_html/careers.php on line 1038
+[19-Jun-2018 10:02:39 UTC] PHP Warning:  file_get_contents(./resumes/Sun Flower.csv): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:03:11 UTC] PHP Warning:  file_get_contents(./resumes/Sun Flower.csv): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:04:19 UTC] PHP Warning:  file_get_contents(./resumes/3x75mm Slotted Screwdriver MPT MHA01001-3x75.jpg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:05:21 UTC] PHP Warning:  file_get_contents(./resumes/mysql.ppt): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:06:33 UTC] PHP Warning:  file_get_contents(./resumes/string_functions.pptx): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:07:38 UTC] PHP Warning:  file_get_contents(string_functions.pptx): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:08:05 UTC] PHP Warning:  file_get_contents(P1.ppt): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:11:57 UTC] PHP Warning:  file_get_contents(p5.ppt): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:15:09 UTC] PHP Warning:  fread() expects parameter 1 to be resource, string given in /home/goldensuntechn/public_html/careers.php on line 96
+[19-Jun-2018 10:20:22 UTC] PHP Parse error:  syntax error, unexpected 'fclose' (T_STRING) in /home/goldensuntechn/public_html/careers.php on line 99
+[19-Jun-2018 10:20:26 UTC] PHP Parse error:  syntax error, unexpected 'fclose' (T_STRING) in /home/goldensuntechn/public_html/careers.php on line 99
+[19-Jun-2018 10:20:44 UTC] PHP Parse error:  syntax error, unexpected 'fclose' (T_STRING) in /home/goldensuntechn/public_html/careers.php on line 99
+[19-Jun-2018 10:21:00 UTC] PHP Parse error:  syntax error, unexpected 'fclose' (T_STRING) in /home/goldensuntechn/public_html/careers.php on line 99
+[19-Jun-2018 10:22:25 UTC] PHP Warning:  file_get_contents(60X60.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:22:45 UTC] PHP Warning:  file_get_contents(p10.ppt): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 23
+[19-Jun-2018 10:33:04 UTC] PHP Warning:  getimagesize(): Filename cannot be empty in /home/goldensuntechn/public_html/careers.php on line 20
+[19-Jun-2018 10:33:04 UTC] PHP Warning:  file_get_contents(./resumes/DSC00843.JPG): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 100
+[19-Jun-2018 10:40:06 UTC] PHP Warning:  file_get_contents(des.jpg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 100
+[19-Jun-2018 10:47:30 UTC] PHP Warning:  file_get_contents(blogdbdetails.txt): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 48
+[19-Jun-2018 10:47:30 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 127
+[19-Jun-2018 10:48:05 UTC] PHP Warning:  file_get_contents(pos-site-index.html): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 48
+[19-Jun-2018 10:48:05 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 127
+[19-Jun-2018 11:17:25 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 90
+[19-Jun-2018 11:22:44 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 93
+[19-Jun-2018 11:23:13 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 93
+[19-Jun-2018 11:24:00 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 93
+[19-Jun-2018 11:25:32 UTC] PHP Warning:  filesize(): stat failed for ./resumes/60X60.png in /home/goldensuntechn/public_html/careers.php on line 99
+[19-Jun-2018 11:25:32 UTC] PHP Warning:  fopen(./resumes/60X60.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 101
+[19-Jun-2018 11:25:32 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 103
+[19-Jun-2018 11:25:32 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/goldensuntechn/public_html/careers.php on line 105
+[19-Jun-2018 11:27:43 UTC] PHP Warning:  file_get_contents(50X50.png): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 105
+[19-Jun-2018 11:29:32 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/goldensuntechn/public_html/careers.php on line 93
+[19-Jun-2018 11:41:19 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/goldensuntechn/public_html/careers.php on line 5
+[19-Jun-2018 11:41:29 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/goldensuntechn/public_html/careers.php on line 5
+[19-Jun-2018 11:42:48 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/goldensuntechn/public_html/careers.php on line 5
+[19-Jun-2018 11:44:04 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/goldensuntechn/public_html/careers.php on line 5
+[19-Jun-2018 11:44:07 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/goldensuntechn/public_html/careers.php on line 5
+[19-Jun-2018 11:44:10 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/goldensuntechn/public_html/careers.php on line 5
+[19-Jun-2018 11:49:48 UTC] PHP Warning:  move_uploaded_file(): Filename cannot be empty in /home/goldensuntechn/public_html/carrers.php on line 17
+[19-Jun-2018 11:49:48 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpl0K1QG' to '' in /home/goldensuntechn/public_html/carrers.php on line 17
+[19-Jun-2018 11:51:20 UTC] PHP Warning:  move_uploaded_file(): Filename cannot be empty in /home/goldensuntechn/public_html/carrers.php on line 17
+[19-Jun-2018 11:51:21 UTC] PHP Warning:  move_uploaded_file(): Unable to move '/tmp/phpKbyU0g' to '' in /home/goldensuntechn/public_html/carrers.php on line 17
+[22-Jun-2018 11:50:45 UTC] PHP Warning:  copy(manu resume.jpg): failed to open stream: No such file or directory in /home/goldensuntechn/public_html/careers.php on line 201
+[22-Jun-2018 11:50:45 UTC] PHP Warning:  unlink(manu resume.jpg): No such file or directory in /home/goldensuntechn/public_html/careers.php on line 203

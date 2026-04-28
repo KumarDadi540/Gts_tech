@@ -1,0 +1,376 @@
+
+
+@media(min-width:200px) and (max-width:767px) {
+
+/*about goldensun*/
+.span6 h4 {
+	font-size: 20px;
+}
+.span6 p {
+	padding: 10px 0 0 0;
+}
+.span6 img {
+	padding-top: 20px;
+}
+.read_more_text {
+	margin-left: -13px;
+	margin-top: -13px;
+}
+/*about goldensun end*/
+
+#services {
+	margin-top: -30px;
+}
+p.lead {
+	padding: 0 10px 0 10px;
+}
+#services h1, #services h2, #services h3, #services h4, #services h5, #services h6 {
+	text-align: center;
+}
+.media_content {
+	padding: 0 15px;
+}
+body>section {
+	padding: 10px 0 50px 0;
+}
+/*footer styles*/
+#bottom h1, #bottom h2, #bottom h3, #bottom h4, #bottom h5, #bottom h6 {
+	padding: 10px 0 0px 15px;
+}
+#bottom ul.address>li>i {
+	padding: 0 0 0 15px;
+}
+strong {
+	padding: 0 0 0 15px;
+}
+li {
+	padding: 0 0 0 15px;
+}
+#footer .cp {
+	padding: 0 0 0 15px;
+}
+.social{
+	float:left !important;
+	}
+#bottom ul.thumbnails li{
+	display:inline;
+	}
+#mobile_socilaicons {
+	display: block;
+}
+#social_icons img{
+	width:35px;
+	height:35px;
+	}
+/*footer styles end*/
+
+/*recent works start here*/
+.preview img {
+	width: 100%;
+	height: 100%;
+}
+.gallery .pattern {
+	text-align: center;
+	padding-left: 30px;
+}
+#recent-works {
+	padding-top: 30px;
+}
+.preview {
+	text-align: center;
+}
+
+/*recent works end here*/
+
+#line {
+	display: block;
+	border: 1px solid #333;
+	margin-left: 15px;
+	margin-right: 15px;
+}
+#line_desc {
+	display: none;
+}
+/*navbar styles*/
+/*.navbar .btn-navbar {
+    margin-top: 35px;
+    margin-right: 25px;
+    background: #E67E22;
+    border-radius: 3px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	-ms-border-radius: 3px;
+	-o-border-radius:3px;
+}
+header.navbar .nav {
+	background:#CCC;
+	width:320px;
+	border:1px solid #999;
+	}
+header.navbar .nav>li {
+	border-bottom:1px solid #999;
+	}
+
+header.navbar .nav>li:last-child{
+	border:none;
+	}*/
+/*navbar styles end*/
+}
+
+@media(min-width:768px) and (max-width:1024px) {
+/*about goldensun*/
+.span6 h4 {
+	font-size: 20px;
+}
+.span6 p {
+	padding: 10px 0 0 0;
+}
+.span6 img {
+	padding-top: 0px;
+}
+.span6.golden {
+	display: block;
+	padding-top: 10px;
+}
+.span6.golden img {
+	width: 100%;
+	height: 100%;
+}
+/*about goldensun*/
+}
+
+@media(min-width:200px) and (max-width:1024px) {
+	.pattern{
+	margin-bottom:10px !important;
+	}
+/*slider styles*/
+#slide-show {
+	display: none;
+}
+#slide-show-mobile{
+	display:block;
+	}
+#carousel-example-generic {
+	display: block;
+}
+/*.banner {
+	height: auto;
+}
+.banner .carousel-inner > .item > a > img, .banner .carousel-inner > .item > img {
+	min-height: 240px;
+	max-width: 120%;
+}
+.banner h2 {
+	letter-spacing: normal;
+	padding-left: 0;
+	color: #fff;
+}
+.banner h3 {
+	font-size: 20px;
+	color: #fff;
+	margin-bottom: 0px;
+}
+.bannercontrols .prevarrow, .bannercontrols .nextarrow {
+	width: 22px;
+	height: 30px;
+}
+.banner a.view_collection {
+	font-size: 14px;
+}
+.item1 {
+	background: #E67E22;
+}
+.item2 {
+	background: #3498DB;
+}
+.item3 {
+	background: #215f77;
+}
+.item4 {
+	background:#F66;
+}
+.banner, .wrapper {
+	text-align: center;
+}
+.banner img {
+	width: 100%;
+}
+.carousel-inner .item {
+	height: 100%;
+}
+.bannercontrols .prevarrow, .bannercontrols .nextarrow {
+	position: absolute;
+	left: 0;
+	top: 50%;
+	margin-top: -24.5px;
+	width: 36px;
+	height: 48px;
+	background: url(../images/sample/slider/leftarrow.png) no-repeat left top;
+	z-index: 999999999;
+	background-size: 100%;
+}
+.bannercontrols .nextarrow {
+	left: auto;
+	right: 0;
+	padding-right: 5px;
+	background: url(../images/sample/slider/rightarrow.png) no-repeat left top;
+	background-size: 100%;
+}
+a.view_collection {
+	border: 3px solid #fff;
+	height: 36px;
+	line-height: 36px;
+	min-width: 100px;
+	padding: 0 20px;
+	font-size: 16px;
+	text-align: center;
+	color: #fff;
+	margin: 0 auto;
+	display: inline-block;
+	font-weight: bold;
+	text-transform: uppercase;
+	border-radius: 2px;
+	-webkit-border-radius: 2px;
+	-moz-border-radius: 2px;
+	-ms-border-radius: 2px;
+	-o-border-radius: 2px;
+	margin-bottom: 30px;
+}*/
+/*slider styles*/
+/*body styles*/
+body {
+	background: #fff;
+	margin: 0 auto;
+	padding-top: 0px;
+}
+/*body styles*/
+/*navbar styles*/
+.mainnav {
+	display: block;
+}
+.navbar .btn-navbar {
+	display: none;
+}
+.mainnav .navbar-toggle {
+	position: absolute;
+	right: 25px;
+	text-align: left;
+	top: 40px;
+	background: #E67E22;
+}
+.mainnav.navbar-default .navbar-toggle .icon-bar {
+	width: 15px;
+	height: 3px;
+	margin: 2px 0 0 4px;
+	color: #fff;
+}
+.mainnav .navbar-toggle strong {
+	color: #fff;
+	margin-left: -11px;
+	font-size: 10px;
+}
+.mainnav #navbar {
+	margin: 20px 0 0 0;
+	text-align: left;
+	border: none;
+	padding: 0;
+}
+.mainnav #navbar ul > li:last-child {
+	border-bottom: 1px solid #ccc;
+}
+.mainnav #navbar ul > li {
+	border-top: 1px solid #ccc;
+	padding: 0;
+	float: none;
+	clear: both;
+}
+.mainnav #navbar ul > li:hover {
+	background: #e5e5e5;
+}
+.mainnav #navbar ul > li a {
+	padding-left: 22px;
+	margin: 0;
+	font-size: 14px;
+	text-transform: uppercase;
+	color: #000;
+}
+.mainnav #navbar ul > li a:hover {
+	color: #E67E22;
+}
+.mainnav .nav.navbar-nav {
+	padding: 0 0 0px 0;
+	width: 100%;
+	margin: 0;
+}
+.mainnav li a, .mainnav.navbar-default .navbar-nav>li>a {
+	font-family: "Fjalla One";
+}
+/*.mainnav .dropdown-menu ul li {
+	line-height: 28px;
+}
+.mainnav .navbar-nav>li>.dropdown-menu {
+	min-width:100%;
+}
+.dropdown-menu ul li a{
+	font-size:12px;
+	}
+.mainnav li .heirloom a {
+	padding:20px 30px 0px 0px;
+}*/
+/*navbar styles end*/
+#footer #gototop {
+	position: fixed;
+	right: 20px;
+	bottom: 0px;
+}
+.cont_address{
+	padding-left:0px;
+	}
+}
+
+@media(min-width:768px) and (max-width:1024px) {
+.mainnav .navbar-toggle strong {
+	margin-left: 0px;
+}
+#footer #gototop {
+	position: fixed;
+	right: 0px;
+	bottom: 0px;
+}
+}
+@media(min-width:200px) and (max-width:767px) {
+h4.addr{
+	padding-top:60px;
+	}
+.hovereffect h2 {
+  font-size: 15px;
+   padding: 10px 0;
+}
+.hovereffect .overlay {
+  width: 80%;
+  height: 80%;
+  left: 10%;
+  top: 15%;
+  }
+.career-text h2{
+	font-size:30px;
+	color:#e76e22;
+	}
+p.career-mobile-text{
+	font-size:13px;
+	width:300px;
+	}
+.career-mobile-text{
+	display:block;
+	}
+.desk-text{
+	display:none;
+	}
+.career-text{
+	padding-top:0px;
+	padding-left:15px;
+	}
+#tweets{
+	margin-bottom: 60px;
+}
+}

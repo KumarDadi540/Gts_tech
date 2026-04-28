@@ -1,0 +1,203 @@
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: toEmail in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 3
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: fieldFormEmail in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 4
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: fieldFormName in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 5
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: fieldSubject in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 6
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: attachment in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 9
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: attachment in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 10
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined index: attachment in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 11
+[07-Dec-2017 05:42:37 UTC] PHP Warning:  file(): Filename cannot be empty in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 16
+[07-Dec-2017 05:42:37 UTC] PHP Notice:  Undefined variable: message in /home/duniyatools/public_html/shopmytools.com/mail_nani/sendemail.php on line 50
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:46:12 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:46:40 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:49:51 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:50:28 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:52:31 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:52:55 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 05:53:27 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 10:17:08 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 10:17:09 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 10:17:09 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strname in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 4
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: straddress in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 5
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strcity in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 6
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strstate in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 7
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strno in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 9
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: stremail in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 12
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strcomments in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 13
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 16
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 17
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 18
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined index: strresume in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 19
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined variable: job_title in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 125
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined variable: first_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 130
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined variable: last_name in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 135
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined variable: email in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 140
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined variable: current_company in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 146
+[07-Dec-2017 12:17:16 UTC] PHP Notice:  Undefined variable: mobile in /home/duniyatools/public_html/shopmytools.com/mail_nani/mail.php on line 152
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: txtTo in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 7
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: txtSubject in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 8
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: txtDescription in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 9
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: fileAttach in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 10
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: txtFormName in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 15
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: txtFormEmail in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 15
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: txtFormEmail in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 15
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: fileAttach in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 27
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: file1 in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 70
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: name in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 77
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: email_Id in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 78
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: email_Id in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 79
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 81
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined index: file1 in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 82
+[07-Dec-2017 12:50:54 UTC] PHP Warning:  filesize(): stat failed for ./resumes/ in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 83
+[07-Dec-2017 12:50:54 UTC] PHP Warning:  fopen(./resumes/): failed to open stream: No such file or directory in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 84
+[07-Dec-2017 12:50:54 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 85
+[07-Dec-2017 12:50:54 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 86
+[07-Dec-2017 12:50:54 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 96
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined index: file1 in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 70
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined index: name in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 77
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined index: email_Id in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 78
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined index: email_Id in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 79
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 81
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined index: file1 in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 82
+[07-Dec-2017 12:51:27 UTC] PHP Warning:  filesize(): stat failed for ./resumes/ in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 83
+[07-Dec-2017 12:51:27 UTC] PHP Warning:  fopen(./resumes/): failed to open stream: No such file or directory in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 84
+[07-Dec-2017 12:51:27 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 85
+[07-Dec-2017 12:51:27 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 86
+[07-Dec-2017 12:51:27 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 96
+[07-Dec-2017 13:05:28 UTC] PHP Warning:  mail(): Multiple or malformed newlines found in additional_header in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 40
+[07-Dec-2017 13:23:35 UTC] PHP Notice:  Use of undefined constant strHeader - assumed 'strHeader' in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 42
+[07-Dec-2017 13:24:02 UTC] PHP Notice:  Use of undefined constant strHeader - assumed 'strHeader' in /home/duniyatools/public_html/shopmytools.com/mail_nani/upload2.php on line 42
+[08-Dec-2017 05:52:00 UTC] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 32
+[08-Dec-2017 05:52:00 UTC] PHP Notice:  Use of undefined constant strHeader - assumed 'strHeader' in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 42
+[08-Dec-2017 05:58:04 UTC] PHP Warning:  filesize(): stat failed for ./resumes/DSC01542.JPG in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 31
+[08-Dec-2017 05:58:04 UTC] PHP Warning:  fopen(./resumes/DSC01542.JPG): failed to open stream: No such file or directory in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 32
+[08-Dec-2017 05:58:04 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 33
+[08-Dec-2017 05:58:04 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 34
+[08-Dec-2017 05:58:04 UTC] PHP Warning:  file_get_contents(): Filename cannot be empty in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 48
+[08-Dec-2017 05:58:04 UTC] PHP Notice:  Use of undefined constant strHeader - assumed 'strHeader' in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/upload2.php on line 58

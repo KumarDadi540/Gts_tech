@@ -1,0 +1,6 @@
+[16-May-2018 09:18:23 UTC] WordPress database error Unknown column 'wp_' in 'field list' for query SELECT wp_
+[16-May-2018 11:05:55 UTC] PHP Fatal error:  Allowed memory size of 262144 bytes exhausted (tried to allocate 3072 bytes) in /home/goldensuntechn/public_html/blog/wp-includes/default-constants.php on line 18
+[16-May-2018 11:05:56 UTC] PHP Fatal error:  Allowed memory size of 262144 bytes exhausted (tried to allocate 12288 bytes) in /home/goldensuntechn/public_html/blog/wp-includes/load.php on line 614
+[16-May-2018 11:05:58 UTC] PHP Fatal error:  Allowed memory size of 262144 bytes exhausted (tried to allocate 12288 bytes) in /home/goldensuntechn/public_html/blog/wp-includes/load.php on line 614
+[16-May-2018 11:06:00 UTC] PHP Fatal error:  Allowed memory size of 262144 bytes exhausted (tried to allocate 12288 bytes) in /home/goldensuntechn/public_html/blog/wp-includes/load.php on line 614
+[16-May-2018 11:06:18 UTC] PHP Fatal error:  Allowed memory size of 262144 bytes exhausted (tried to allocate 9600 bytes) in /home/goldensuntechn/public_html/blog/wp-content/themes/hueman/option-tree/includes/ot-functions-admin.php on line 2852

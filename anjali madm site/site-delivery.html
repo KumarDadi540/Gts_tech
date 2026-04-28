@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link href="http://netdna.bootstrapcdn.com/bootstrap/3.1.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.1.0/js/bootstrap.min.js"></script>
+<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+<!------ Include the above in your HEAD tag ---------->
+</head>
+<body>
+<div class="container" id="printContent" style="background:#ffffff;">
+    <div class="row" >
+	<style>
+	body{
+  background-color: #F6F6F6; 
+}
+.brandSection{
+ /* background-color: #3B99B3; */
+  border:1px solid #417482;
+}
+.headerLeft h1{
+  color:#fff;
+  margin: 0px;
+  font-size:28px;
+}
+.header{
+  border-bottom: 2px solid #417482;
+  padding: 10px;
+}
+.headerRight p{
+  margin: 0px;
+  font-size:10px;
+  color:#88CFE3;
+  text-align: right;
+}
+.contentSection{
+  background-color: #fff;
+  padding: 0px;
+}
+.content{
+  background-color: #fff;
+ /* padding:20px; */
+}
+.content h1{
+  font-size:22px;
+  margin:0px;
+}
+.content p{
+  margin: 0px;
+  font-size: 11px;
+}
+.content span{
+  font-size: 11px;
+  /*color:#F2635F; */
+}
+.panelPart{
+  background-color: #fff;
+}
+.panel-body{
+  background-color: #3BA4C2;
+  color:#fff;
+  padding: 5px;
+}
+.panel-footer {
+  background-color:#fff; 
+}
+.panel-footer h1{
+  font-size: 20px;
+  padding:15px;
+  border:1px dotted #DDDDDD;
+}
+.panel-footer p{
+  font-size:13px;
+ /* background-color: #F6F6F6; */
+  padding: 0px;
+}
+.tableSection{
+  background-color: #fff;
+}
+.tableSection h1{
+  font-size:18px;
+  margin:0px;
+}
+th{
+ /* background-color: #383C3D;
+  color:#fff; */
+}
+.table{
+  padding-bottom: 10px;
+  margin:0px;
+}
+#productTable td:nth-child(2){
+  text-align: left;
+} 
+td { 
+  height: 100%;
+}
+.bg {
+ background-color: #f00;
+  width: 100%; 
+  height: 100%; 
+  display: block; 
+}
+.lastSectionleft{
+  background-color: #fff;
+  padding-top:20px;
+}
+/*.Sectionleft p{
+  border:1px solid #DDDDDD;
+  height:140px;
+  padding: 5px;
+} */
+.Sectionleft span{
+  color:#42A5C5;
+}
+.lastPanel{
+  text-align:center;
+}
+.panelLastLeft p,.panelLastRight p{
+  font-size:11px;
+  /*padding:5px 2px 5px 10px; */
+}
+.img-responsive{
+height:35px !important;
+}
+	</style>
+        <div class="col-md-12 col-sm-12" style="padding-left: 1px;">
+                        <div class="col-md-3 col-sm-3 col-xs-3 headerLeft" style="padding-left: 1px;">
+                           <img src="https://www.shopmytools.com/images/smtlogo.png" alt="logo" class="img-responsive" style="height:50px;">
+                        </div>
+                        <div class="col-md-6 col-sm-6 col-xs-6 headerRight">
+                           <h4 style="text-align: center;padding-top: 0px;"> Tax Invoice</h4>
+                        </div>
+                    </div>
+	   <div class="col-xs-12">
+			<div class="row">
+    			<div class="col-xs-6">
+    				<address style="margin-bottom: 1px;">
+    				<strong>Shop Details :</strong><br>
+    					Golden Sun Technology Pvt.Ltd,</br>						                       			   
+    				</address>
+					<p>PAN : AWAFH2714A</br>		
+						GSTIN : 27AWAFH2714A1Z4</br></p>
+    			</div>
+    			<div class="pull-right">
+    				<address style="margin-bottom: 0px;">
+    					<strong>Date:</strong>
+    					March 7, 2014
+    				</address>
+					<address style="margin-bottom: 0px;">
+    					<strong>Order ID:</strong>
+    					3463643634
+    				</address>
+    			</div>
+    		</div>
+    		<div class="row">
+    			
+    			<div class="col-xs-6">
+    				<address style="margin-bottom:0;">
+    				<strong>Billed To:</strong><br>
+    					Srinivas Reddy, Mobile : 9014647398</br>					
+    				</address>
+					<address style="margin-bottom:0;">
+    				<strong>Address :</strong>
+    									
+    				</address>
+    			</div>
+				<div class="col-xs-6">
+    				<address style="margin-bottom:0;">
+    				<strong>Ship To:</strong><br>
+    					Srinivas Reddy, Mobile : 9014647398</br>					
+    				</address>
+					<address style="margin-bottom:0;">
+    				<strong>Address :</strong>
+    									
+    				</address>
+    			</div>
+    			
+    		
+    		</div>
+    		<div class="row">
+    			<div class="col-xs-6">
+    				<address>
+    				<strong>Shipping Type : </strong> <span>Delivery</span><br>
+    					
+    				</address>
+    			</div>
+    			<div class="col-xs-6">
+    				<address>
+    				<strong>Payment Method : </strong> <span>COD/Payu</span>
+    					
+    				</address>
+    			</div>
+    		</div>
+    	</div>
+    </div>
+    
+    <div class="row">
+	                        <div class="col-md-12 col-sm-12 tableSection">                         
+                            <table class="table text-center table-bordered" style="font-size: 12px;" id="productTable">
+                              <thead>
+                                <tr>
+                                  <th style="text-align:right;width:30px;padding: 3px;">Sr.</br><span></span></br></th>
+                                  <th style="padding: 3px;">Product ID <br/>Product Name</br>Model NO</th>
+								  <th style="text-align:right;width:80px;padding: 3px;">HSN Code</br><span></span></br></th>
+								  <th style="width:50px;text-align:right;padding: 3px;">Qty</br><span></span></br></th>
+                                  <th style="width:100px;text-align:right;padding: 3px;">MRP (&#8377)</br><span></span></br></th>
+                                  <th style="width:100px;text-align:right;padding: 3px;">Price (&#8377)</br><span></span></br></th>
+								   <th style="width:60px;text-align:right;padding: 3px;">Tax %</br><span></span></br></th>
+								   <th style="width:100px;text-align:right;padding: 3px;">Tax Value (&#8377)</br><span></span></br></th>
+								   <th style="width:100px;text-align:right;padding: 3px;">Value (&#8377)</br><span></span></br></th>
+                                </tr>
+                              </thead>
+                              <tbody>
+                                <tr>
+                                  <td style="vertical-align: bottom;text-align:right;padding: 3px;">1</br><span></span></br></td>
+                                  <td style="padding: 3px;"><span>313232</span></br><span>10Kg SDS-Max Demolition Hammer </span><br/><span>Dewalt D2</span></td>
+                                  <td style="vertical-align: bottom;text-align:right;padding: 3px;">1234567</br><span></span></br></td>
+                                  <td style="text-align:right;vertical-align: bottom;padding: 3px;">3</br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">1000.00 </br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">900.00 </br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">18</br><span></span></br></td>
+								   <td style="text-align:right;vertical-align: bottom;padding: 3px;">50.00</br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">2850.00 </br><span></span></br></td>
+                                </tr>
+                               <tr>
+                                  <td style="vertical-align: bottom;text-align:right;padding: 3px;">2</br><span></span></br></td>
+                                  <td style="padding: 3px;"><span>313232</span></br><span>10Kg SDS-Max Demolition Hammer </span><br/><span>Dewalt D2</span></td>
+                                  <td style="vertical-align: bottom;text-align:right;padding: 3px;">1234567</br><span></span></br></td>
+                                  <td style="text-align:right;vertical-align: bottom;padding: 3px;">3</br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">1000.00 </br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">900.00 </br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">18</br><span></span></br></td>
+								   <td style="text-align:right;vertical-align: bottom;padding: 3px;">50.00</br><span></span></br></td>
+								  <td style="text-align:right;vertical-align: bottom;padding: 3px;">2850.00 </br><span></span></br></td>
+                                </tr>
+                              </tbody>
+                          </table>
+                        </div>
+							<div class="col-md-12 col-sm-12 " style="padding-left:1px;margin-bottom:10px;padding-bottom:30px;padding-right: 0px;"> 
+						    <div class="col-md-8 col-xs-8">
+							 <p>Total Amount in words : <span></span></p>
+							 <br/>
+							     <p><strong>Declaration: </strong></p>
+							  <p style="width: 69%;">We declare that this invoice shows the acutal price of the goods describe the aboove and that all particulars are true and correct. <p>
+							 
+							</div>
+							 <div class="col-md-4 col-xs-4 text-right" style="">					
+							  <table class="table" style="font-size: 12px;">
+							  <tbody>
+							  <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Total Net (Excl. Tax)(&#8377) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;">5700.00</p></td>
+							   </tr>
+							    <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Othercharges1 (&#8377) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							    <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Othercharges2 (&#8377) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							     <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Othercharges3 (&#8377) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							     <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Total CGST  (%):</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							   <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Total SGST  (%) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							   <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Total IGST  (%) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							   <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Coupon Amount (&#8377) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">0.00 </p></td>
+							   </tr>
+							   <tr>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;"><p style="margin: 0 0 0px;font-size: 11px;">Total Value (&#8377) :</p></td>
+							   <td style="padding: 2px;border:none;line-height: 1.028571;" class="text-right"><p style="margin: 0 0 0px;font-size: 11px;">5700.00 </p></td>
+							   </tr>						
+							  </table>
+							 </div>
+						  </div>
+                      </br>
+					   </br>
+						<div class="col-md-12 col-sm-12 " style="padding-left:1px;"> 
+						<div style="margin-top: 0px;">
+						    <div class="col-md-7 col-xs-7">
+							    <p><strong>Terms & Conditions : </strong></p>
+							</div>
+							 <div class="col-md-5 col-xs-5" style="padding-right: 10px;margin-top: 20px;">
+							  <div style="border: 1px solid #DDDDDD;  height: 140px; padding: 5px;margin-bottom:10px;position: relative;">
+							   <div class="text-center">
+							    <p style="position: absolute;bottom: 0px;margin-left: 27%;">(Dealer shop name and seal)</p>
+								
+								</div>
+                               </div>							  
+							 </div>
+							 </div>
+						  </div>
+						  <div class="col-md-12 col-sm-12" style="margin-bottom:10px;margin-top:10px;"> 
+						   <center>* This is a computer generated and does not require a physcial signature</center>
+						  </div>
+    	<!--<div class="col-md-12">
+    		<div class="panel panel-default">
+    			<div class="panel-heading">
+    				<h3 class="panel-title"><strong>Order summary</strong></h3>
+    			</div>
+    			<div class="panel-body">
+    				<div class="table-responsive">
+    					<table class="table table-condensed">
+    						<thead>
+                                <tr>
+        							<td><strong>Item</strong></td>
+        							<td class="text-center"><strong>Price</strong></td>
+        							<td class="text-center"><strong>Quantity</strong></td>
+        							<td class="text-right"><strong>Totals</strong></td>
+                                </tr>
+    						</thead>
+    						<tbody>
+    							
+    							<tr>
+    								<td>BS-200</td>
+    								<td class="text-center">$10.99</td>
+    								<td class="text-center">1</td>
+    								<td class="text-right">$10.99</td>
+    							</tr>
+                                <tr>
+        							<td>BS-400</td>
+    								<td class="text-center">$20.00</td>
+    								<td class="text-center">3</td>
+    								<td class="text-right">$60.00</td>
+    							</tr>
+                                <tr>
+            						<td>BS-1000</td>
+    								<td class="text-center">$600.00</td>
+    								<td class="text-center">1</td>
+    								<td class="text-right">$600.00</td>
+    							</tr>
+    							<tr>
+    								<td class="thick-line"></td>
+    								<td class="thick-line"></td>
+    								<td class="thick-line text-center"><strong>Subtotal</strong></td>
+    								<td class="thick-line text-right">$670.99</td>
+    							</tr>
+    							<tr>
+    								<td class="no-line"></td>
+    								<td class="no-line"></td>
+    								<td class="no-line text-center"><strong>Shipping</strong></td>
+    								<td class="no-line text-right">$15</td>
+    							</tr>
+    							<tr>
+    								<td class="no-line"></td>
+    								<td class="no-line"></td>
+    								<td class="no-line text-center"><strong>Total</strong></td>
+    								<td class="no-line text-right">$685.99</td>
+    							</tr>
+    						</tbody>
+    					</table>
+    				</div>
+    			
+				</div>
+    		</div>
+    	</div>  -->
+    </div>
+</div>
+ <div class="">
+                        <button class="btn btn-primary btn-sm col-sm-offset-5 col-sm-1" id="print" onclick="PrintDiv();" style="background-color:#068693;color:#fff;">Print <i class="glyph-icon icon-print"></i></button>
+                      </div>
+					  <script>
+					 
+ function PrintDiv() {			
+						var disp_setting="toolbar=yes,location=no,";
+						disp_setting+="directories=yes,menubar=yes,";
+						disp_setting+="scrollbars=yes,width=650, height=600, left=100, top=25";
+						   var content_vlue = document.getElementById('printContent').innerHTML;
+						   var docprint=window.open("","",disp_setting);
+						   docprint.document.open();
+						   docprint.document.write('<!DOCTYPE html');
+						  // docprint.document.write('"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">');
+						 //  docprint.document.write('<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">');
+						   docprint.document.write('<html><head><title>Tax Invoice</title><link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet"><link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"><style>table{font-size:10px} table > thead > tr > th{padding:5px !important;}.dateTitile{line-height:0.4em;}</style>');
+						   docprint.document.write('<style type="text/css">body{ margin:0px;');
+						   docprint.document.write('font-family:verdana,Arial;color:#000;');
+						   docprint.document.write('font-family:Verdana, Geneva, sans-serif; font-size:10px;}');
+						   docprint.document.write('a{color:#000;text-decoration:none;} #printDiv{padding: 4px 0px !important;border:1px solid #000;} .dateTitile{line-height:0.4em;} </style>');
+						   docprint.document.write('</head><body onLoad="self.print()">');
+						   docprint.document.write(content_vlue);
+						   docprint.document.write('</body></html>');
+						   docprint.document.close();
+						   docprint.focus();
+                      }
+
+					  </script>
+</body>
+</html>

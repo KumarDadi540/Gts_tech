@@ -1,0 +1,21 @@
+[08-Dec-2017 06:49:18 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 13
+[08-Dec-2017 06:49:19 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 28
+[08-Dec-2017 06:50:58 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 13
+[08-Dec-2017 06:50:58 UTC] PHP Warning:  filesize(): stat failed for ./resumes/DSC01542.JPG in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 15
+[08-Dec-2017 06:50:58 UTC] PHP Warning:  fopen(./resumes/DSC01542.JPG): failed to open stream: No such file or directory in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 16
+[08-Dec-2017 06:50:58 UTC] PHP Warning:  fread() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 17
+[08-Dec-2017 06:50:58 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, boolean given in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 18
+[08-Dec-2017 06:50:58 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 28
+[08-Dec-2017 06:53:04 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 13
+[08-Dec-2017 06:53:04 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 28
+[08-Dec-2017 06:54:53 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 13
+[08-Dec-2017 06:54:53 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 28
+[08-Dec-2017 06:59:19 UTC] PHP Notice:  Undefined index: phone in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 13
+[08-Dec-2017 06:59:19 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 28
+[08-Dec-2017 07:41:28 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
+[08-Dec-2017 07:56:00 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
+[08-Dec-2017 08:05:42 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
+[08-Dec-2017 08:05:51 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
+[08-Dec-2017 08:07:52 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
+[08-Dec-2017 08:08:01 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
+[08-Dec-2017 08:10:06 UTC] PHP Notice:  Undefined variable: c in /home/duniyatools/public_html/goldensuntechnology.com/mail_nani/file/resumeupload.php on line 55
